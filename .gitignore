@@ -1,0 +1,16 @@
+
+﻿# History
+**/History/
+
+# Backup files
+**/*.~*
+**/*.bak
+
+# Output files
+**/Project Outputs/
+**/Outputs/
+
+# Generated files
+*.zip
+*.log
+/schematic/AOT_Board/__Previews/*.SchDocPreview
